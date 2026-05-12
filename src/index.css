@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+.input {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(15, 23, 42, 0.78);
+  padding: 0.75rem 0.9rem;
+  color: white;
+  outline: none;
+}
+
+.input:focus {
+  border-color: rgba(34, 211, 238, 0.7);
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.12);
+}
+
+.input::placeholder {
+  color: rgba(148, 163, 184, 0.9);
+}
+
+select.input option {
+  color: #0f172a;
+}
